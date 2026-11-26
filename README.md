@@ -6,7 +6,7 @@ Desarrollador Full Stack con enfoque en **backend**. Soy ingeniero mecatrónico 
 - **Backend:** PHP 8, Node.js / Express, APIs REST
 - **Bases de datos:** MySQL
 - **Frontend:** JavaScript, HTML, CSS, Bootstrap
-- **Herramientas:** Git, Docker, Composer
+- **Herramientas:** Git, Docker
 - **Extra:** integración de IA en aplicaciones
 
 ## 🚀 Proyectos destacados
