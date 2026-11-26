@@ -1,16 +1,27 @@
-### Hi there 👋
+# Hola, soy Iván Alejandro Gaitán 👋
 
-<!--
-**alejo95-svg/alejo95-svg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desarrollador Full Stack con enfoque en **backend**. Soy ingeniero mecatrónico y tengo una especialización en Ingeniería de Software (UNIR). Busco roles de **Junior Backend / Software Developer**, remoto o en Bogotá.
 
-Here are some ideas to get you started:
+## 🛠️ Stack
+- **Backend:** PHP 8, Node.js / Express, APIs REST, JWT
+- **Bases de datos:** MySQL, MongoDB
+- **Frontend:** JavaScript, React, HTML, CSS, Bootstrap
+- **Herramientas:** Git, Docker, Composer
+- **Extra:** integración de IA en aplicaciones
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Proyectos destacados
+- [pos](https://github.com/alejo95-svg/pos): sistema de punto de venta MVC en PHP con roles y envío de correos.
+- [Edumaster_ciclo_4](https://github.com/alejo95-svg/Edumaster_ciclo_4): plataforma de capacitaciones con React, Express, MongoDB y JWT.
+- [Proyecto_tesis](https://github.com/alejo95-svg/Proyecto_tesis): aplicación web en PHP y MySQL con reportes PDF (tesis de grado).
+
+
+
+
+
+
+
+
+
+
+
+
