@@ -10,7 +10,7 @@ Desarrollador Full Stack con enfoque en **backend**. Soy ingeniero mecatrónico 
 - **Extra:** integración de IA en aplicaciones
 
 ## 🚀 Proyectos destacados
-- [pos](https://github.com/alejo95-svg/pos): sistema de punto de venta MVC en PHP con roles y envío de correos.
+- [pos](https://github.com/alejo95-svg/pos): sistema de punto de venta MVC en PHP con roles, productos y cuentas de mesa.
 - [Edumaster_ciclo_4](https://github.com/alejo95-svg/Edumaster_ciclo_4): plataforma de capacitaciones con Node.js y Express.
 - [Proyecto_tesis](https://github.com/alejo95-svg/Proyecto_tesis): aplicación web en PHP y MySQL con reportes PDF (tesis de grado).
 
